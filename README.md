@@ -41,7 +41,7 @@ high-quality patents may earn returns that a standard risk model cannot explain 
 
 The full report is a single self-contained HTML file:
 
-- **Live:** https://USERNAME.github.io/final-project/
+- **Live:** https://andychen050724-cyber.github.io/final-project/
 - **Local:** open `index.html` in any browser — no server, no dependencies (all figures and tables
   are embedded).
 
